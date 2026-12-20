@@ -56,7 +56,3 @@ rc-service gpt-bot stop
 rc-update del gpt-bot default
 # 查看实时日志
 tail -f /root/rss/gpt.log
-
-
-
-
